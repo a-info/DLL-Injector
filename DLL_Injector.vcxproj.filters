@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="App">
+      <UniqueIdentifier>{CFE5203E-CB38-498C-B46F-83344A3EA2BE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{4307E6BF-CC23-4D62-B87C-78EC75E21FB4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Platform">
+      <UniqueIdentifier>{51660B1D-4BC2-4CC1-9207-66975B11ED30}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{D95EBCFC-E0BA-4372-951B-418313DCAD40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="UI">
+      <UniqueIdentifier>{C0B39A5B-937C-411E-BEC1-6EA3A0D854C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Features">
+      <UniqueIdentifier>{8A2F1D7B-5C09-4E11-9B4D-3F7A2C6E8D15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Fonts">
+      <UniqueIdentifier>{73897C4A-211F-40E8-A7C7-22D8156AF406}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vendor">
+      <UniqueIdentifier>{EEB72DC4-23AF-408A-A0E2-A03EA442EBAE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vendor\ImGui">
+      <UniqueIdentifier>{EBD31865-FD33-43CD-89B7-A12E15E7F7C9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vendor\Backends">
+      <UniqueIdentifier>{7117D734-0BA4-47EE-9B58-C7BA0FEB98E4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{043573E0-87B9-455A-8F3C-D38D8031ED05}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\resources\DLL_Injector.rc">
+      <Filter>Resources</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="src\resources\app.manifest">
+      <Filter>Resources</Filter>
+    </Manifest>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\config.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\diagnostics.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\platform\window.cpp">
+      <Filter>Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\platform\renderer.cpp">
+      <Filter>Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="src\assets\assets.cpp">
+      <Filter>Assets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\style.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\text.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\shapes.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\widgets.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\glass_cursor.cpp">
+      <Filter>UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\features\injector.cpp">
+      <Filter>Features</Filter>
+    </ClCompile>
+    <ClCompile Include="src\features\injector_view.cpp">
+      <Filter>Features</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Fonts\data.cpp">
+      <Filter>Fonts</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Fonts\fa6_solid.cpp">
+      <Filter>Fonts</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Fonts\fa6_regular.cpp">
+      <Filter>Fonts</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Fonts\fa6_brands.cpp">
+      <Filter>Fonts</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_draw.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_tables.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\imgui_widgets.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\misc\freetype\imgui_freetype.cpp">
+      <Filter>Vendor\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_dx11.cpp">
+      <Filter>Vendor\Backends</Filter>
+    </ClCompile>
+    <ClCompile Include="thirdparty\imgui\backends\imgui_impl_win32.cpp">
+      <Filter>Vendor\Backends</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\config.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\diagnostics.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\platform\window.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="src\platform\renderer.h">
+      <Filter>Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="src\assets\assets.h">
+      <Filter>Assets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\style.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\text.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\shapes.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\widgets.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\glass_cursor.h">
+      <Filter>UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\features\injector.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="src\features\injector_view.h">
+      <Filter>Features</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Fonts\data.h">
+      <Filter>Fonts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Fonts\fa6_data.h">
+      <Filter>Fonts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Fonts\fa6_icons.h">
+      <Filter>Fonts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Fonts\fa6_brands_icons.h">
+      <Filter>Fonts</Filter>
+    </ClInclude>
+    <ClInclude Include="src\resources\resource.h">
+      <Filter>Resources</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="src\resources\app.ico">
+      <Filter>Resources</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

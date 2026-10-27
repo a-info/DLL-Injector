@@ -1,0 +1,33 @@
+# ----- Visual Studio / MSBuild -----
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# ----- Build output -----
+Release/
+Debug/
+x64/
+[Ww]in64/[Dd]ebug/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.iobj
+*.ipdb
+*.tlog
+
+# ----- VMProtect / signed artifacts -----
+*.vmp
+*.vmp.exe
+*.vmp.pdb
+
+# ----- Local scratch / tooling -----
+build-memory/
+_backup_src_*.zip
+
+# ----- OS -----
+Thumbs.db
+.DS_Store
+desktop.ini

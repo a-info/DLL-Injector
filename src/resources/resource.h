@@ -1,0 +1,7 @@
+#ifndef DLL_INJECTOR_RESOURCE_H
+#define DLL_INJECTOR_RESOURCE_H
+
+#define IDI_APP_ICON 101
+
+#endif
+
